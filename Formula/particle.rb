@@ -1,28 +1,28 @@
 class Particle < Formula
   desc "Build and run sandboxed tools for LLMs, from the shell or over MCP"
   homepage "https://github.com/partite-ai/particles"
-  version "1.2.0"
+  version "1.2.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/partite-ai/particles/releases/download/v1.2.0/particle-v1.2.0-darwin-arm64.tar.gz"
-      sha256 "80202d92932c25c8d68a3ad351172180461194aa97c9191bc7b10f07e0e3f1d2"
+      url "https://github.com/partite-ai/particles/releases/download/v1.2.1/particle-v1.2.1-darwin-arm64.tar.gz"
+      sha256 "c0d4bec6b01f2d95719ff9625782c1035a79e95c616292033277669cd4b3b103"
     end
     on_intel do
-      url "https://github.com/partite-ai/particles/releases/download/v1.2.0/particle-v1.2.0-darwin-amd64.tar.gz"
-      sha256 "7e7db496f603dedaf8100fcaacbe046b779924ad783a7d88cdd4193ee9a97b1c"
+      url "https://github.com/partite-ai/particles/releases/download/v1.2.1/particle-v1.2.1-darwin-amd64.tar.gz"
+      sha256 "df29570d44247f7106748244b3abac73d81ebd1d930e46caaffc84ab07483bc2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/partite-ai/particles/releases/download/v1.2.0/particle-v1.2.0-linux-arm64.tar.gz"
-      sha256 "6856a819fd26465dda7b4866c29cad188e48cffafcd2ebb158d572529c08fd4b"
+      url "https://github.com/partite-ai/particles/releases/download/v1.2.1/particle-v1.2.1-linux-arm64.tar.gz"
+      sha256 "5882eb89ceacf122e5ad9854b66aa4afce8bd1667eeb2e5f87e3e875ae7f0100"
     end
     on_intel do
-      url "https://github.com/partite-ai/particles/releases/download/v1.2.0/particle-v1.2.0-linux-amd64.tar.gz"
-      sha256 "0acf876c121903aebb451bf984f2866d58216409b5e0b5e48b01e716def01908"
+      url "https://github.com/partite-ai/particles/releases/download/v1.2.1/particle-v1.2.1-linux-amd64.tar.gz"
+      sha256 "524d4fa2b0038b5cf8d76291a656d500f2d36750c9e66b1b350eac621ec1ec7a"
     end
   end
 
